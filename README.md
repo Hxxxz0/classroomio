@@ -1,193 +1,219 @@
-<a href="https://classroomio.com/">
-  <img alt="ClassroomIO is a no-code tool that allows you build and scale your online bootcamp with ease." src="https://raw.githubusercontent.com/rotimi-best/classroomio/main/apps/classroomio-com/static/classroomio-opengraph-image.png" />
-  <h1 align="center">ClassroomIO.com</h1>
-  <p align="center">
-    The Open Source Learning Management System for Companies
-    <br />
-    <a href="https://classroomio.com">Website</a>  |  <a href="https://dub.sh/ciodiscord">Join Discord community</a>
-  </p>
-</a>
+# 🧠 智能辅学平台
 
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/629e2bb8994345729513c4d69ccbe3d5)](https://app.codacy.com/gh/rotimi-best/classroomio?utm_source=github.com&utm_medium=referral&utm_content=rotimi-best/classroomio&utm_campaign=Badge_Grade)
+基于大模型驱动的智能辅学平台，提供图文问答、个性化学习计划、专属学习资源推荐与AI学情分析，全面助力学生高效成长。
 
-## ✨ About ClassroomIO.com
+## ✨ 功能特色
 
-<img alt="ClassroomIO Courses page" src="https://raw.githubusercontent.com/rotimi-best/classroomio/main/apps/classroomio-com/static/classroomio-courses.png" />
+### 🤖 AI学习助手
+- **智能问答**：支持文本和图片输入的AI对话
+- **流式回复**：实时流式输出，提升用户体验
+- **图片识别**：上传题目图片，AI自动分析解答
+- **多轮对话**：保持上下文记忆，支持追问和澄清
 
-Streamline training for everyone with ClassroomIO.com. Our all-in-one platform empowers bootcamps, educators, and businesses to manage training programs easily. With our platform, anyone can run multiple classes and cohorts all from one UI. The application is mobile-first, which means that students can access your lesson materials from any device.
+### 📅 个性化学习计划
+- **智能规划**：基于AI分析生成每日学习任务
+- **任务管理**：支持任务状态跟踪和进度管理
+- **打卡系统**：完成任务后可进行评分和情绪记录
+- **动态调整**：根据学习表现动态调整计划内容
 
-### Mission: Provide Students with the Best Learning Experience
+### 📚 个性化学习资源库
+- **智能推荐**：AI基于学习薄弱点推荐相关资源
+- **多种类型**：练习题、视频、教程、测试等多样化内容
+- **分类筛选**：按学科、难度、类型等多维度筛选
+- **收藏管理**：支持资源收藏和学习跟踪
 
-At ClassroomIO, our mission is to provide students with the best possible learning experience. We believe in empowering educators with the tools they need to deliver high-quality education that is accessible, engaging, and effective.
+### 📊 个人学习分析报告
+- **能力雷达图**：直观展示各学科能力强弱
+- **学习曲线**：追踪学习表现随时间的变化趋势
+- **活跃度热力图**：可视化展示每日学习打卡记录
+- **AI诊断报告**：智能分析优势、劣势和改进建议
 
-### Key Features
+## 🏗️ 技术架构
 
-1. **📚 Advanced Course Management:** You can create unlimited courses, create lessons, invite students, add assignments, grade their assignments, and even generate certificates.
-2. **👨‍👩‍👦 Multi-Teacher Management:** You can invite other teachers into your organization and assign them individual courses.
-3. **🤖 AI Integration:** We've got OpenAI integration for quick course creation where you can generate course content, lesson outlines, and even generate assignments right from your lesson notes.
-4. **💬 Forum:** Students can ask questions in your dedicated community and get answers from either you or other students.
-5. **💻 Dedicated Student Dashboard:** Once you create an account, you get a dedicated dashboard where your students can access all their courses, assignments, and more.
-6. **🔒 Fully open source:** You can self-host the entire stack on your servers.
+### 前端技术栈
+- **框架**：SvelteKit
+- **样式**：Tailwind CSS
+- **图表**：Canvas绘制的自定义图表组件
+- **类型检查**：TypeScript
 
-### Roadmap Features
+### 后端技术栈
+- **框架**：FastAPI
+- **API文档**：Swagger/OpenAPI
+- **数据验证**：Pydantic
+- **异步支持**：Python asyncio
 
-1. **Forms:** Instead of using Google Forms to collect vital information from your students, you will be able to create forms directly within the dashboard.
-2. **Course Templates:** You can clone a full course or share templates with other people.
-3. **Analytics:** You can track data about your students across multiple courses.
-4. **Run Courses on Messengers:** Students can just join a channel on slack/discord/telegram and a bot automatically sends daily lesson content to your students without you doing anything.
+### 核心特性
+- 📱 **响应式设计**：完美适配各种设备屏幕
+- 🎨 **现代化UI**：简洁美观的用户界面
+- ⚡ **高性能**：流式数据传输和异步处理
+- 🔒 **类型安全**：TypeScript + Pydantic双重保障
 
-Please reach out to me on [twitter](https://x.com/rotimi_best) if you have any feature request.
+## 🚀 快速开始
 
-## Built With
+### 环境要求
+- Node.js 18+
+- Python 3.8+
+- pnpm
 
-- [SvelteKit](https://kit.svelte.dev/?ref=classroomio.com)
-- [Supabase](https://supabase.com/?ref=classroomio.com)
-- [TailwindCSS](https://tailwindcss.com/?ref=classroomio.com)
+### 安装步骤
 
-## Get a Demo
+1. **克隆项目**
+```bash
+git clone <repository-url>
+cd intelligent-tutoring-platform
+```
 
-You can book a quick 15 min demo to see if ClassroomIO is a good fit for you
+2. **安装前端依赖**
+```bash
+pnpm install
+```
 
-<a href="https://cal.com/classroomio/demo">
-  <img src="https://cal.com/book-with-cal-dark.svg" alt="Book a Call with ClassroomIO.com">
-</a>
+3. **安装后端依赖**
+```bash
+cd apps/backend
+pip install -r requirements.txt
+```
 
-<!-- GETTING STARTED -->
+4. **启动后端服务**
+```bash
+cd apps/backend
+python main.py
+```
+后端服务将在 http://localhost:8000 启动
 
-## Getting Started
+5. **启动前端开发服务器**
+```bash
+# 在项目根目录
+pnpm dev
+```
+前端服务将在 http://localhost:5173 启动
 
-To get a local copy up and running, please follow these simple steps.
+## 📖 API 文档
 
-### Prerequisites
+后端API文档可在后端服务启动后访问：
+- Swagger UI: http://localhost:8000/docs
+- ReDoc: http://localhost:8000/redoc
 
-Here is what you need to be able to run ClassroomIO.com
+## 🎯 功能模块详解
 
-- [Node.js](https://nodejs.org/) (Version: >=18.x)
-- [Supabase CLI](https://github.com/supabase/cli)
-- [Docker](https://docs.docker.com/engine/install/)
-- [NPM](https://www.npmjs.com/)
+### 🤖 AI聊天助手 (`/chat`)
+- 支持文本和图片输入
+- AI实时流式回复
+- 智能分析题目和提供解答
+- 可将对话内容添加到学习计划或生成诊断
 
-### Project Structure
+### 📅 学习计划管理 (`/plan`)
+- 查看每日学习任务
+- 切换日期查看不同日期的计划
+- 任务状态管理（待开始、进行中、已完成）
+- 打卡评分和情绪记录
 
-This repo is a mono repo that consists of 3 projects:
+### 📚 资源库 (`/library`)
+- 浏览AI推荐的学习资源
+- 按类型、学科、难度筛选资源
+- 搜索功能快速找到目标资源
+- 收藏感兴趣的学习内容
 
-1. `classroomio-com`: The landing page of ClassroomIO hosted [here](https://classroomio.com)
-2. `backend`: The backend service that handles PDF, video processing, Emailing and Notifications.
-3. `dashboard`: The web application that runs the learning management system hosted [here](https://app.classroomio.com).
-4. `docs`: Official documentation of ClassroomIO hosted [here](https://classroomio.com/docs)
+### 📊 分析报告 (`/dashboard`)
+- 查看学科能力雷达图
+- 追踪学习表现趋势
+- 查看学习活跃度热力图
+- 获取AI生成的个性化学习建议
 
-## Development
+## 🛠️ 开发指南
 
-### Gitpod Setup
+### 项目结构
+```
+智能辅学平台/
+├── apps/
+│   ├── dashboard/          # SvelteKit前端应用
+│   │   ├── src/
+│   │   │   ├── routes/     # 页面路由
+│   │   │   ├── lib/        # 组件和工具
+│   │   │   └── app.html    # HTML模板
+│   │   └── package.json
+│   └── backend/            # FastAPI后端服务
+│       ├── main.py         # 主应用文件
+│       └── requirements.txt
+├── packages/               # 共享包
+└── package.json           # 根配置文件
+```
 
-1. Click the button below to open this project in Gitpod.
+### 添加新功能
+1. **前端页面**：在 `apps/dashboard/src/routes/` 添加新路由
+2. **API接口**：在 `apps/backend/main.py` 添加新的端点
+3. **组件开发**：在 `apps/dashboard/src/lib/components/` 创建可复用组件
 
-2. This will open a fully configured workspace in your browser with all the necessary dependencies already installed.
+### 自定义配置
+- 前端配置：`apps/dashboard/vite.config.ts`
+- 后端配置：`apps/backend/main.py` 中的应用设置
+- 样式配置：`apps/dashboard/tailwind.config.js`
 
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/rotimi-best/classroomio)
+## 🎨 设计系统
 
-### Local Setup
+### 色彩方案
+- **主色调**：蓝色渐变 (Blue to Purple)
+- **功能色**：
+  - 成功：绿色系 (`green-500`)
+  - 警告：橙色系 (`orange-500`)
+  - 错误：红色系 (`red-500`)
+  - 信息：蓝色系 (`blue-500`)
 
-1. Fork the repo, then clone it using the following command (remember to replace the url with the url from your forked repo)
+### 组件规范
+- **卡片设计**：圆角 (`rounded-xl`)，阴影 (`shadow-sm`)
+- **按钮样式**：渐变背景，悬停效果
+- **表单元素**：统一的边框和焦点样式
+- **图表组件**：Canvas绘制，支持交互
 
-   ```bash
-   git clone https://github.com/rotimi-best/classroomio.git
-   ```
+## 🔧 部署指南
 
-2. Go to project folder
+### 开发环境部署
+```bash
+# 启动完整开发环境
+pnpm dev
+```
 
-   ```bash
-   cd classroomio
-   ```
+### 生产环境部署
+```bash
+# 构建前端
+cd apps/dashboard
+pnpm build
 
-3. Set up Node if your Node version does not meet the project's requirements, as instructed by the documentation., "nvm" (Node Version Manager) allows using Node at the version required by the project:
+# 启动生产环境后端
+cd apps/backend
+uvicorn main:app --host 0.0.0.0 --port 8000
+```
 
-   ```bash
-   nvm use
-   ```
+### Docker部署
+```dockerfile
+# 可以创建Docker配置文件进行容器化部署
+```
 
-   You first might need to install the specific version and then use it:
+## 🤝 贡献指南
 
-   ```bash
-   nvm install && nvm use
-   ```
+1. Fork本项目
+2. 创建功能分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 打开Pull Request
 
-   You can install nvm from [here](https://github.com/nvm-sh/nvm).
+## 📄 许可证
 
-   You also need to have pnpm installed, you can find the installation guide [here](https://pnpm.io/installation#using-npm)
+本项目采用MIT许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
 
-4. Set up your `.env` file
+## 🙏 致谢
 
-   - Go to `apps/classroomio-com`, `apps/dashboard` and `apps/backend`.
-   - Duplicate the `.env.example` file and rename it to `.env`
-   - Populate your .env files with the neccessary variables
+- SvelteKit团队提供的优秀前端框架
+- FastAPI团队提供的高性能Python Web框架
+- Tailwind CSS提供的原子化CSS框架
+- 所有为开源社区做出贡献的开发者们
 
-To get the environmental variables for supabase continue to step(5)
+## 📞 联系我们
 
-5. Install all dependencies
+- 项目主页：[GitHub Repository]
+- 问题反馈：[GitHub Issues]
+- 功能建议：[GitHub Discussions]
 
-   ```bash
-   pnpm i
-   ```
+---
 
-6. Setup Supabase.
-
-   - Install and Start [docker](https://docs.docker.com/engine/install/)
-   - Go to the project directory in your terminal and start Supabase
-
-     ```bash
-       pnpm supabase:start
-     ```
-
-   - You should get a result like this
-
-     ```bash
-       supabase local development setup is running.
-
-         API URL: http://127.0.0.1:54321
-     GraphQL URL: http://127.0.0.1:54321/graphql/v1
-           DB URL: postgresql://postgres:postgres@127.0.0.1:54322/postgres
-       Studio URL: http://127.0.0.1:54323
-     Inbucket URL: http://127.0.0.1:54324
-       JWT secret: super-secret-jwt-token-with-at-least-32-characters-long
-         anon key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0
-     service_role key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImV4cCI6MTk4MzgxMjk5Nn0.EGIM96RAZx35lJzdJsyH-qQwv8Hdp7fsn3W0YpN81IU
-     ```
-
-   - Add Supabase environment variables into `app/dashboard` folder, which should be taken from the result of `pnpm supabase:start`
-
-     ```env
-       PUBLIC_SUPABASE_URL=<API URL>
-       PUBLIC_SUPABASE_ANON_KEY=<anon key>
-       PRIVATE_SUPABASE_SERVICE_ROLE=<service_role key>
-     ```
-
-   - To view the Supabase studio, open the Studio URL from the result of `pnpm supabase:start`
-
-7. Run all projects (in development mode)
-
-   ```bash
-   pnpm dev
-   ```
-
-8. All projects should start running
-
-   - `classroomio-com`: [http://localhost:5174](http://localhost:5174)
-   - `backend`: [http://localhost:3002](http://localhost:3002)
-   - `dashboard`: [http://localhost:5173](http://localhost:5173)
-   - `docs`: [http://localhost:3000](http://localhost:3000)
-
-9. Running a specific project
-
-   - **classroomio-com**: `pnpm dev --filter=classroomio-com`
-   - **backend**: `pnpm dev --filter=backend`
-   - **dashboard**: `pnpm dev --filter=dashboard`
-   - **docs**: `pnpm dev --filter=docs`
-
-10. Login into `dashboard`
-
-    - Visit [http://localhost:5174/login](http://localhost:5173/login)
-    - Enter email: `admin@test.com`
-    - Enter password: `123456`
-     
-    To learn more about how to login with a dummy account, [go here.](https://classroomio.com/docs/contributor-guides/demo-accounts)
+🚀 **开始你的智能学习之旅吧！** 让AI成为你的专属学习伙伴，体验个性化、高效的学习方式。
